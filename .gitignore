@@ -2,3 +2,10 @@
 
 # Jupyter
 .ipynb_checkpoints
+
+# Submissions
+*/submission.csv
+
+# Other
+*.data
+*.names

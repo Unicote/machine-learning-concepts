@@ -1,0 +1,9 @@
+// Project tasks configuration. See https://zed.dev/docs/tasks for documentation.
+//
+// Example:
+[
+  {
+    "label": "lab-1",
+    "command": "python3 lab1/make_submission.py",
+  },
+]
