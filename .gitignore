@@ -1,5 +1,11 @@
 .DS_Store
 
+# Zed
+.zed
+
+# Python
+*/__pycache__
+
 # Jupyter
 .ipynb_checkpoints
 
