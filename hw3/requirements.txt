@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib>=3.6
+scikit-learn
+folium
+jupyter
